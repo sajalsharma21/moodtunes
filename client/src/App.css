@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0f0f0f;
+  color: #ffffff;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Navbar Css */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background-color: #1a1a1a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  border-bottom: 1px solid #2a2a2a;
+  z-index: 100;
+}
+
+.navbar-logo {
+  font-size: 20px;
+  font-weight: 600;
+  color: #a78bfa;
+}
+
+.theme-toggle {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+
+/* Bottom Nav */
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 65px;
+  background-color: #1a1a1a;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  border-top: 1px solid #2a2a2a;
+  z-index: 100;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.nav-item .nav-label {
+  font-size: 11px;
+  color: #888;
+}
+
+.nav-item.active .nav-label {
+  color: #a78bfa;
+}
+
+.nav-item .nav-icon {
+  font-size: 20px;
+}
+
+
+/* CSS of Pages */
+
+.page {
+  padding: 80px 20px 80px;
+}
+
+.page h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #888;
+  font-size: 15px;
+}
+
+.section {
+  margin: 24px 0;
+}
+
+.section-label {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.mood-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.mood-btn {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  color: #ffffff;
+  padding: 12px 8px;
+  border-radius: 12px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.mood-btn.active {
+  background: #a78bfa;
+  border-color: #a78bfa;
+  color: #000;
+  font-weight: 600;
+}
+
+.language-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.lang-btn {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  color: #ffffff;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.lang-btn.active {
+  background: #a78bfa;
+  border-color: #a78bfa;
+  color: #000;
+  font-weight: 600;
+}
+
+.find-btn {
+  width: 100%;
+  padding: 16px;
+  background: #a78bfa;
+  border: none;
+  border-radius: 14px;
+  color: #000;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: all 0.2s;
+}
+
+.find-btn:hover {
+  background: #9061f9;
+}
